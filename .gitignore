@@ -108,3 +108,7 @@ package-lock.json
 import_log.json
 # Archive folder for old files
 archive/
+
+# Gmail API credentials and tokens (sensitive)
+scripts/credentials.json
+scripts/token.pickle
